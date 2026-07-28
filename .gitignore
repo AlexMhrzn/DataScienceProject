@@ -1,0 +1,14 @@
+# Ignore everything
+*
+
+# Keep these files
+!.gitignore
+!README.md
+
+# Keep script folder
+!script/
+!script/**
+
+# Keep plots folder
+!plots/
+!plots/**
